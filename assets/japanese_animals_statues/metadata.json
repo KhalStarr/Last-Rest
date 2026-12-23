@@ -1,0 +1,22 @@
+{
+  "group_id": "8dd103f7-177d-48b8-9bb6-dbcadcb9b338",
+  "objects": [
+    {
+      "id": "967193b2-c385-4e5e-954d-f7f9548f3872",
+      "name": "base",
+      "prompt": "Object: japanese animals statues (unknown)",
+      "size": {
+        "width": 54,
+        "height": 54
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/japanese_animals_statues.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-12-23T03:54:13.925748"
+}

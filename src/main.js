@@ -1,14 +1,20 @@
 import { createGraveyardMap, getZoneAt, prepareGloomyAssets, renderMapTerrain, TILE_SIZE } from './map.js';
 import { createPlayer, renderPlayer, updatePlayer } from './player.js';
 
+const GAME_VERSION = '0.3.0';
+
 const canvas = document.getElementById('game-canvas');
 const ctx = canvas.getContext('2d');
 const zoneBadge = document.getElementById('zone-badge');
+const versionBadge = document.getElementById('version-badge');
 const coordsEl = document.getElementById('coords');
 const promptEl = document.getElementById('prompt');
 const toastEl = document.getElementById('toast');
 const btnZones = document.getElementById('btn-zones');
 const btnNight = document.getElementById('btn-night');
+const btnReload = document.getElementById('btn-reload');
+
+if (versionBadge) versionBadge.textContent = `v${GAME_VERSION}`;
 
 const TIME_MODES = [
   { name: 'Day',   tint: 'rgba(255, 240, 200, 0.04)', glow: 0.14 },
@@ -34,8 +40,28 @@ function loadImage(src) {
     const img = new Image();
     img.onload = () => resolve(img);
     img.onerror = () => reject(new Error(`Failed to load ${src}`));
-    img.src = src;
+    img.src = `${src}?v=${GAME_VERSION}`;
   });
+}
+
+function forceReloadWithCacheBust() {
+  const url = new URL(window.location.href);
+  url.searchParams.set('r', String(Date.now()));
+  window.location.replace(url.toString());
+}
+
+async function checkForNewVersion() {
+  try {
+    const res = await fetch(`version.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data?.version && data.version !== GAME_VERSION) {
+      showToast(`New build v${data.version} detected — reloading…`);
+      setTimeout(forceReloadWithCacheBust, 900);
+    }
+  } catch {
+    // Offline or blocked — ignore quietly
+  }
 }
 
 function showToast(message) {
@@ -89,6 +115,7 @@ function cycleTimeMode() {
 }
 
 window.addEventListener('resize', resizeCanvas);
+window.addEventListener('focus', checkForNewVersion);
 window.addEventListener('keydown', (e) => {
   if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) {
     e.preventDefault();
@@ -112,18 +139,19 @@ canvas.addEventListener('wheel', (e) => {
 
 btnZones.addEventListener('click', toggleZones);
 btnNight.addEventListener('click', cycleTimeMode);
+if (btnReload) btnReload.addEventListener('click', forceReloadWithCacheBust);
 
 function drawAtmosphere(ctx, mode) {
   ctx.fillStyle = mode.tint;
   ctx.fillRect(0, 0, map.width, map.height);
 
-  // Warm radial lantern + player lantern + crematorium glow
+  // Warm radial lantern + player + crematorium glow
   ctx.save();
   ctx.globalCompositeOperation = 'lighter';
 
   const lights = [
-    ...map.lanterns.map((l) => ({ x: l.x, y: l.y - 26, r: 135, a: mode.glow })),
-    { x: player.x + (player.dir === 'left' ? -16 : 16), y: player.y - 16, r: 125, a: mode.glow * 0.9 },
+    ...map.lanterns.map((l) => ({ x: l.x, y: l.y - 42, r: 145, a: mode.glow })),
+    { x: player.x, y: player.y - 18, r: 105, a: mode.glow * 0.65 },
     { x: 16.0 * TILE_SIZE, y: 14.5 * TILE_SIZE, r: 165, a: mode.glow * 1.15 },
   ];
 
@@ -141,12 +169,37 @@ function drawAtmosphere(ctx, mode) {
   ctx.restore();
 }
 
+async function loadChibiSprites() {
+  const dirs = ['south', 'north', 'east', 'west'];
+  const idle = {};
+  const walk = {};
+
+  await Promise.all(dirs.map(async (dir) => {
+    idle[dir] = await loadImage(`assets/Chibi/Idle/rotations/${dir}.png`);
+    const frames = [];
+    for (let i = 0; i < 6; i++) {
+      const idx = String(i).padStart(3, '0');
+      frames.push(await loadImage(`assets/Chibi/Idle/animations/Walking/${dir}/frame_${idx}.png`));
+    }
+    walk[dir] = frames;
+  }));
+
+  return { idle, walk };
+}
+
 async function start() {
   resizeCanvas();
+  setInterval(checkForNewVersion, 15000);
 
   let assets;
+  let playerSprites;
   try {
-    const [dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil] = await Promise.all([
+    const [
+      dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil,
+      treeSprite, boatSprite, lanternSprite, goatStatue, craneStatue, foxStatue,
+      fenceSouth, fenceGateSouth,
+      chibi,
+    ] = await Promise.all([
       loadImage('assets/Terrain/dirt_path_wang.png'),
       loadImage('assets/Terrain/bog_water_wang.png'),
       loadImage('assets/Terrain/mud_overlay_wang.png'),
@@ -154,14 +207,29 @@ async function start() {
       loadImage('assets/Terrain/cobble_path_overlay.png'),
       loadImage('assets/Terrain/flower_grass_64x64.png'),
       loadImage('assets/Terrain/tilled_soil_wang.png'),
+      loadImage('assets/Object_0/Object_0/rotations/Object_0.png'),
+      loadImage('assets/Object_0_copy/Object_0_copy/rotations/Object_0_copy.png'),
+      loadImage('assets/Object_0_copy_2/Object_0_copy_2/rotations/Object_0_copy_2.png'),
+      loadImage('assets/Object_0_copy_3/Object_0_copy_3/rotations/Object_0_copy_3.png'),
+      loadImage('assets/Object_0_copy_4/Object_0_copy_4/rotations/Object_0_copy_4.png'),
+      loadImage('assets/japanese_animals_statues/japanese_animals_statues/rotations/japanese_animals_statues.png'),
+      loadImage('assets/Fences/Fence/rotations/south.png'),
+      loadImage('assets/Fences/Fence_Gate_V2/rotations/south.png'),
+      loadChibiSprites(),
     ]);
-    assets = prepareGloomyAssets({ dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil });
+
+    assets = prepareGloomyAssets({
+      dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil,
+      treeSprite, boatSprite, lanternSprite, goatStatue, craneStatue, foxStatue,
+      fenceSouth, fenceGateSouth,
+    });
+    playerSprites = chibi;
   } catch (err) {
     ctx.fillStyle = '#151210';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.fillStyle = '#e8dcc6';
     ctx.font = '14px ui-monospace, monospace';
-    ctx.fillText('Error loading terrain tiles. Run from a local server (e.g. python3 -m http.server).', 24, 48);
+    ctx.fillText('Error loading game assets. Run from a local server (e.g. python3 -m http.server).', 24, 48);
     ctx.fillText(String(err), 24, 72);
     return;
   }
@@ -196,7 +264,7 @@ async function start() {
     ctx.translate(Math.round(viewW / 2 - camX), Math.round(viewH / 2 - camY));
 
     renderMapTerrain(ctx, map, assets, state.showZones, state.time);
-    renderPlayer(ctx, player);
+    renderPlayer(ctx, player, playerSprites);
     drawAtmosphere(ctx, TIME_MODES[state.timeModeIndex]);
 
     ctx.restore();

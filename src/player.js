@@ -6,7 +6,7 @@ export function createPlayer() {
     y: 14.5 * TILE_SIZE,
     speed: 220,
     radius: 14,
-    dir: 'up',
+    dir: 'south',
     walkPhase: 0,
     moving: false,
   };
@@ -27,9 +27,9 @@ export function updatePlayer(player, keys, dt, map) {
     vy /= len;
 
     if (Math.abs(vx) > Math.abs(vy)) {
-      player.dir = vx > 0 ? 'right' : 'left';
+      player.dir = vx > 0 ? 'east' : 'west';
     } else {
-      player.dir = vy > 0 ? 'down' : 'up';
+      player.dir = vy > 0 ? 'south' : 'north';
     }
 
     const nextX = player.x + vx * player.speed * dt;
@@ -42,59 +42,44 @@ export function updatePlayer(player, keys, dt, map) {
       player.y = nextY;
     }
 
-    player.walkPhase += dt * 11;
+    player.walkPhase += dt * 10;
   } else {
     player.walkPhase = 0;
   }
 }
 
-export function renderPlayer(ctx, player) {
-  const bob = player.moving ? Math.abs(Math.sin(player.walkPhase)) * 3 : 0;
+export function renderPlayer(ctx, player, playerSprites) {
   const x = Math.round(player.x);
   const y = Math.round(player.y);
 
-  // Ground shadow
-  ctx.fillStyle = 'rgba(0, 0, 0, 0.32)';
+  // Soft ground shadow
+  ctx.fillStyle = 'rgba(0, 0, 0, 0.34)';
   ctx.beginPath();
-  ctx.ellipse(x, y + 6, 14, 6, 0, 0, Math.PI * 2);
+  ctx.ellipse(x, y + 6, 15, 6, 0, 0, Math.PI * 2);
   ctx.fill();
 
-  // Boots
-  const stride = player.moving ? Math.sin(player.walkPhase) * 4 : 0;
-  ctx.fillStyle = '#2d221c';
-  ctx.fillRect(x - 8, y - 2 + stride * 0.5, 6, 7);
-  ctx.fillRect(x + 2, y - 2 - stride * 0.5, 6, 7);
-
-  // Groundskeeper coat
-  ctx.fillStyle = '#3b4a43';
-  ctx.fillRect(x - 11, y - 22 - bob, 22, 22);
-  // Scarf
-  ctx.fillStyle = '#b97b42';
-  ctx.fillRect(x - 10, y - 24 - bob, 20, 5);
-
-  // Head
-  ctx.fillStyle = '#e5c6a8';
-  ctx.fillRect(x - 8, y - 36 - bob, 16, 13);
-
-  // Hat
-  ctx.fillStyle = '#2b2625';
-  ctx.fillRect(x - 12, y - 38 - bob, 24, 5);
-  ctx.fillRect(x - 8, y - 46 - bob, 16, 9);
-
-  // Eyes when facing down/side
-  if (player.dir !== 'up') {
-    ctx.fillStyle = '#241b17';
-    const ex = player.dir === 'left' ? -3 : player.dir === 'right' ? 3 : 0;
-    ctx.fillRect(x - 4 + ex, y - 31 - bob, 2, 3);
-    ctx.fillRect(x + 2 + ex, y - 31 - bob, 2, 3);
+  const dir = player.dir;
+  let sprite = null;
+  if (playerSprites) {
+    if (player.moving && playerSprites.walk?.[dir]?.length) {
+      const frames = playerSprites.walk[dir];
+      const idx = Math.floor(player.walkPhase) % frames.length;
+      sprite = frames[idx];
+    } else if (playerSprites.idle?.[dir]) {
+      sprite = playerSprites.idle[dir];
+    }
   }
 
-  // Handheld warm lantern
-  const lx = player.dir === 'left' ? x - 16 : x + 16;
-  const ly = y - 16 - bob;
-  ctx.fillStyle = '#ffd98a';
-  ctx.fillRect(lx - 3, ly - 3, 6, 7);
-  ctx.strokeStyle = '#2b241f';
-  ctx.lineWidth = 1.5;
-  ctx.strokeRect(lx - 3, ly - 3, 6, 7);
+  if (sprite) {
+    // Draw pixel-art chibi sprite scaled cleanly from its frame
+    const drawSize = 72;
+    ctx.drawImage(sprite, x - drawSize / 2, y - drawSize + 20, drawSize, drawSize);
+    return;
+  }
+
+  // Fallback placeholder if sprites haven't loaded
+  ctx.fillStyle = '#3b4a43';
+  ctx.fillRect(x - 11, y - 22, 22, 22);
+  ctx.fillStyle = '#e5c6a8';
+  ctx.fillRect(x - 8, y - 36, 16, 13);
 }

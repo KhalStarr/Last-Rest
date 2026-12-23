@@ -1,0 +1,409 @@
+{
+  "note": "Every layer is aligned pixel for pixel with the pose or animation frame of the same name. Draw the pose/base frame, then one variant per slot in slot order.",
+  "size": {
+    "width": 96,
+    "height": 96
+  },
+  "directions": [
+    "south",
+    "south-east",
+    "east",
+    "north-east",
+    "north",
+    "north-west",
+    "west",
+    "south-west"
+  ],
+  "slots": [
+    {
+      "name": "bottoms",
+      "variants": [
+        {
+          "name": "Brown Trousers",
+          "description": "Simple dark espresso-brown trousers",
+          "folder": "bottoms/4_Brown_Trousers"
+        },
+        {
+          "name": "Blue Skirt with Tights",
+          "description": "Matching slate-navy blue pleated knee-length skirt over dark tights",
+          "folder": "bottoms/11_Blue_Skirt_with_Tights"
+        },
+        {
+          "name": "Brown Trousers (blue)",
+          "description": "Simple blue espresso-brown trousers",
+          "folder": "bottoms/13_Brown_Trousers_blue"
+        },
+        {
+          "name": "Brown Trousers (black)",
+          "description": "Simple black espresso-brown trousers",
+          "folder": "bottoms/14_Brown_Trousers_black"
+        },
+        {
+          "name": "Blue Skirt with Tights (tan)",
+          "description": "Matching slate-tan pleated knee-length skirt over dark tights",
+          "folder": "bottoms/15_Blue_Skirt_with_Tights_tan"
+        },
+        {
+          "name": "Blue Skirt with Tights (brown)",
+          "description": "Matching slate-brown pleated knee-length skirt over dark tights",
+          "folder": "bottoms/16_Blue_Skirt_with_Tights_brown"
+        },
+        {
+          "name": "Blue Skirt with Tights (orange)",
+          "description": "Matching slate-orange pleated knee-length skirt over dark tights",
+          "folder": "bottoms/17_Blue_Skirt_with_Tights_orange"
+        }
+      ]
+    },
+    {
+      "name": "shoes",
+      "variants": [
+        {
+          "name": "Brown Shoes",
+          "description": "Sturdy dark espresso-brown leather kitchen shoes",
+          "folder": "shoes/5_Brown_Shoes"
+        },
+        {
+          "name": "Brown Mary Jane's with Socks",
+          "description": "Dark espresso-brown Mary Jane flat shoes with trim cream socks",
+          "folder": "shoes/12_Brown_Mary_Jane_s_with_Socks"
+        },
+        {
+          "name": "Boots",
+          "description": "Cozy mid-calf chestnut-tan suede Ugg-style boots with fluffy cream-white shearling fleece cuffs peeking out at the top and thin dark espresso soles, soft top-left shading, clean warm espresso brown outlines",
+          "folder": "shoes/24_Boots"
+        }
+      ]
+    },
+    {
+      "name": "top",
+      "variants": [
+        {
+          "name": "Chef Jacket",
+          "description": "Double-breasted warm cream-white chef jacket with small brass buttons and a cozy terracotta neckerchief",
+          "folder": "top/2_Chef_Jacket"
+        },
+        {
+          "name": "Server Shirt",
+          "description": "Crisp warm cream bistro button-up shirt with neat sleeves, a tailored dark espresso-brown vest, and a small terracotta-red bow tie at the collar",
+          "folder": "top/6_Server_Shirt"
+        },
+        {
+          "name": "Maid Dress",
+          "description": "A tailored slate-navy blue maid dress bodice with short puffed sleeves and a neat cream-white Peter Pan collar",
+          "folder": "top/9_Maid_Dress"
+        },
+        {
+          "name": "Chunky Knit Sweater (white)",
+          "description": "A cozy chunky-knit sage-white pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/18_Chunky_Knit_Sweater_white"
+        },
+        {
+          "name": "Chunky Knit Sweater (sage)",
+          "description": "A cozy chunky-knit sage-tan pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/19_Chunky_Knit_Sweater_sage"
+        },
+        {
+          "name": "Chunky Knit Sweater (terracotta)",
+          "description": "A cozy chunky-knit sage-orange pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/20_Chunky_Knit_Sweater_terracotta"
+        },
+        {
+          "name": "Chunky Knit Sweater (rose)",
+          "description": "A cozy chunky-knit sage-tan pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/21_Chunky_Knit_Sweater_rose"
+        },
+        {
+          "name": "Chunky Knit Sweater (gold)",
+          "description": "A cozy chunky-knit sage-gold pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/22_Chunky_Knit_Sweater_gold"
+        },
+        {
+          "name": "Chunky Knit Sweater (slate)",
+          "description": "A cozy chunky-knit sage-grey pullover sweater with a cream undershirt collar peeking out",
+          "folder": "top/23_Chunky_Knit_Sweater_slate"
+        }
+      ]
+    },
+    {
+      "name": "waist",
+      "variants": [
+        {
+          "name": "Apron",
+          "description": "A neat dark charcoal-brown waist kitchen apron tied in front",
+          "folder": "waist/3_Apron"
+        },
+        {
+          "name": "Server Apron",
+          "description": "A neat half-length warm cream-linen server bistro apron tied at the waist",
+          "folder": "waist/7_Server_Apron"
+        },
+        {
+          "name": "Maid Apron",
+          "description": "A crisp warm cream-white ruffled pinafore apron tied at the waist",
+          "folder": "waist/10_Maid_Apron"
+        }
+      ]
+    },
+    {
+      "name": "hair",
+      "variants": [
+        {
+          "name": "Messy High Bun",
+          "description": "Soft messy high top-knot bun with loose wavy face-framing strands in warm chestnut-brown, clean warm espresso brown outlines",
+          "folder": "hair/28_Messy_High_Bun"
+        },
+        {
+          "name": "Light Brown Low Bun with Bangs (brown)",
+          "description": "Neat warm chestnut-brown hair pulled back into a tidy low bun with soft front bangs",
+          "folder": "hair/29_Light_Brown_Low_Bun_with_Bangs_brown"
+        },
+        {
+          "name": "Long Soft Wavy (brown)",
+          "description": "Long soft wavy hair falling past the shoulders with gentle curtain bangs in warm honey-brown , clean warm espresso brown outlines",
+          "folder": "hair/30_Long_Soft_Wavy_brown"
+        },
+        {
+          "name": "Braided Pigtails (red)",
+          "description": "Two neat cozy braided pigtails resting forward over the shoulders with soft front bangs in warm red , clean warm espresso brown outlines",
+          "folder": "hair/31_Braided_Pigtails_red"
+        }
+      ]
+    },
+    {
+      "name": "head",
+      "variants": [
+        {
+          "name": "Chef Hat",
+          "description": "A classic tall puffy warm cream-white chef toque hat with subtle vertical pleats, a fitted headband base, soft top-left shading, and clean warm espresso brown outlines",
+          "folder": "head/1_Chef_Hat"
+        },
+        {
+          "name": "Maid Headband",
+          "description": "A cute classic ruffled warm cream-white cloth maid headband sitting neatly across the top of the head",
+          "folder": "head/8_Maid_Headband"
+        },
+        {
+          "name": "Winter Beanie",
+          "description": "A cozy chunky-knit cuffed winter beanie hat in warm terracotta-clay with ribbed knit texture and a fluffy round cream yarn pom-pom on top, soft top-left shading, clean warm espresso brown outlines",
+          "folder": "head/25_Winter_Beanie"
+        },
+        {
+          "name": "Winter Beanie (white)",
+          "description": "A cozy chunky-knit cuffed winter beanie hat in warm terracotta-clay with ribbed knit texture and a fluffy round cream yarn pom-pom on top, soft top-left shading, clean warm espresso white outlines",
+          "folder": "head/26_Winter_Beanie_white"
+        },
+        {
+          "name": "Winter Beanie (tan)",
+          "description": "A cozy chunky-knit cuffed winter beanie hat in warm terracotta-clay with ribbed knit texture and a fluffy round cream yarn pom-pom on top, soft top-left shading, clean warm espresso tan outlines",
+          "folder": "head/27_Winter_Beanie_tan"
+        }
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "name": "Base",
+      "description": null,
+      "folder": "base"
+    }
+  ],
+  "animations": [
+    {
+      "action": "Walking",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "east": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "north": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "west": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "east",
+        "west",
+        "north",
+        "south"
+      ]
+    },
+    {
+      "action": "The character smoothly flexes at the knees and hips, lowering the torso into a seated position. The arms remain tucked close to the body while the center of gravity shifts downward into a stable, compact seated posture. The character faces towards the camera, knees bending as the body lowers towards the camera. The movement remains centred in the frame throughout the descent. Static camera, completely locked-off shot. Maintain the crisp 2D pixel art aesthetic, thick outlines, flat colors, and the strict original perspective throughout the entire fluid animation.",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "action": "Smoothly sitting down from standing into the seated end pose: hips lower slightly back while knees bend 90 degrees and hands move gently onto the thighs, no chair or stool drawn underneath, smooth natural weight shift",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "action": "The character begins in a neutral standing position, then bends at the knees and hips to lower the torso into a seated posture. The arms move slightly forward to balance the weight as the body settles into the final sitting pose. The character faces towards the camera throughout. The lowering motion happens towards the camera, maintaining a front-facing perspective while the knees bend and the body settles into a seated position. Static camera, completely locked-off shot. Maintain the crisp 2D pixel art aesthetic, thick outlines, flat colors, and the strict original perspective throughout the entire fluid animation. Do not make any facial expressions.",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "action": "Go from standing state to the sitting state. No facial expressions. ",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "action": "go from standing into a seated position sitting in a chair ",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "action": "go from standing into a seated position in a chair. no facial expressions. only move the arms and the legs with a slight sitting down bob",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "east": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "north": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "west": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "east",
+        "west",
+        "north",
+        "south"
+      ]
+    },
+    {
+      "action": "bend the knees and hips, lower the body toward the chair, then settle into the seated pose. Keep the character’s position aligned with the chair so they don’t slide or jump.",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "east": {
+          "dx": 20,
+          "dy": 0,
+          "width": 136,
+          "height": 96
+        }
+      },
+      "directions": [
+        "east",
+        "south"
+      ]
+    },
+    {
+      "action": "Lifting to Interact",
+      "canvas": {
+        "south": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "east": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "north": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        },
+        "west": {
+          "width": 96,
+          "height": 96,
+          "dx": 0,
+          "dy": 0
+        }
+      },
+      "directions": [
+        "east",
+        "west",
+        "north",
+        "south"
+      ]
+    }
+  ]
+}

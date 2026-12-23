@@ -63,6 +63,15 @@ h1 {
   color: var(--muted);
 }
 
+.version-badge {
+  font-size: 11px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(116, 182, 188, 0.14);
+  border: 1px solid rgba(116, 182, 188, 0.4);
+  color: #b7dce0;
+}
+
 .hud-actions {
   display: flex;
   align-items: center;

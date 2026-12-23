@@ -163,6 +163,62 @@ export function createGraveyardMap() {
       solid: false,
       label: 'Flower Nursery (Zone 2) — Fresh marigolds for picky epitaph requests.',
     },
+    {
+      id: 'boat',
+      type: 'boat',
+      tx: 16.5, ty: 3.1, w: 1.0, h: 1.6,
+      solid: false,
+      label: 'Old Rowboat — Drifted here from somewhere nobody asks about.',
+    },
+    {
+      id: 'statue_fox',
+      type: 'statue_fox',
+      tx: 10.8, ty: 11.9, w: 0.7, h: 0.9,
+      solid: true,
+      label: 'Fox Guardian Statue — Keeps watch over the cobblestone crossroads.',
+    },
+    {
+      id: 'statue_goat',
+      type: 'statue_goat',
+      tx: 6.2, ty: 9.0, w: 0.7, h: 0.9,
+      solid: true,
+      label: 'Stone Ram Statue — Looks mildly unimpressed with your digging form.',
+    },
+    {
+      id: 'statue_crane',
+      type: 'statue_crane',
+      tx: 11.4, ty: 3.9, w: 0.7, h: 0.9,
+      solid: true,
+      label: 'Stone Crane Statue — Watching the bog ripples in eternal silence.',
+    },
+    {
+      id: 'tree_nw',
+      type: 'tree',
+      tx: 2.0, ty: 1.3, w: 1.5, h: 1.6,
+      solid: false,
+      label: 'Ancient Oak — Good shade for plots that hate direct sunlight.',
+    },
+    {
+      id: 'tree_ne',
+      type: 'tree',
+      tx: 22.8, ty: 1.5, w: 1.5, h: 1.6,
+      solid: false,
+      label: 'Ancient Oak — Rustles loudly right when Midnight Arrivals show up.',
+    },
+    {
+      id: 'tree_sw',
+      type: 'tree',
+      tx: 2.0, ty: 14.2, w: 1.5, h: 1.6,
+      solid: false,
+      label: 'Ancient Oak — Dropped its leaves squarely on the walkway.',
+    },
+    {
+      id: 'tree_east',
+      type: 'tree',
+      tx: 22.8, ty: 7.4, w: 1.5, h: 1.6,
+      solid: false,
+      label: 'Meadow Oak — Shelters the Flower Nursery from bog winds.',
+    },
   ];
 
   // Warm lanterns casting soft glow in dusk/night modes
@@ -308,6 +364,7 @@ export function prepareGloomyAssets(assets) {
     mudOverlay: tintImageForGloom(assets.mudOverlay, 'saturate(0.75) brightness(0.86)'),
     dirtOverlay: tintImageForGloom(assets.dirtOverlay, 'saturate(0.78) brightness(0.88)'),
     cobbleOverlay: tintImageForGloom(assets.cobbleOverlay, 'saturate(0.8) brightness(0.88)'),
+    treeSprite: assets.treeSprite ? tintImageForGloom(assets.treeSprite, 'saturate(0.65) brightness(0.82) hue-rotate(-6deg)') : null,
   };
 }
 
@@ -422,7 +479,7 @@ export function renderMapTerrain(ctx, map, assets, showZones, time) {
   }
 
   // 11. World landmarks / props
-  drawProps(ctx, map, time);
+  drawProps(ctx, map, assets, time);
 }
 
 function drawPerimeterWall(ctx, map) {
@@ -453,7 +510,17 @@ function drawStoneSegment(ctx, x, y, w, h) {
   ctx.strokeRect(x, y, w, h);
 }
 
-function drawProps(ctx, map, time) {
+function drawProps(ctx, map, assets, time) {
+  // Wooden nursery fence along the front of Zone 2 Flower Nursery
+  if (assets.fenceSouth && assets.fenceGateSouth) {
+    const fy = 12.6 * TILE_SIZE;
+    const fxStart = 20.6 * TILE_SIZE;
+    for (let i = 0; i < 4; i++) {
+      const sprite = i === 1 ? assets.fenceGateSouth : assets.fenceSouth;
+      ctx.drawImage(sprite, fxStart + i * 48, fy, 48, 48);
+    }
+  }
+
   for (const p of map.props) {
     const x = p.tx * TILE_SIZE;
     const y = p.ty * TILE_SIZE;
@@ -545,17 +612,52 @@ function drawProps(ctx, map, time) {
         const sway = Math.sin(time * 1.8 + i) * 3;
         ctx.fillRect(x + w / 2 + i * 19 + sway, y + 24, 5, 36 + (Math.abs(i) % 2) * 14);
       }
+    } else if (p.type === 'boat' && assets.boatSprite) {
+      const bob = Math.sin(time * 1.6) * 2.5;
+      ctx.save();
+      ctx.globalAlpha = 0.25;
+      ctx.fillStyle = '#0e1718';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h / 2 + 8, 28, 42, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      ctx.drawImage(assets.boatSprite, x, y + bob, 60, 96);
+    } else if (p.type === 'statue_fox' && assets.foxStatue) {
+      ctx.fillStyle = 'rgba(0,0,0,0.28)';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h - 4, 18, 7, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.drawImage(assets.foxStatue, x - 6, y - 14, 56, 68);
+    } else if (p.type === 'statue_goat' && assets.goatStatue) {
+      ctx.fillStyle = 'rgba(0,0,0,0.28)';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h - 4, 18, 7, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.drawImage(assets.goatStatue, x - 4, y - 16, 48, 74);
+    } else if (p.type === 'statue_crane' && assets.craneStatue) {
+      ctx.fillStyle = 'rgba(0,0,0,0.28)';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h - 4, 18, 7, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.drawImage(assets.craneStatue, x - 4, y - 16, 46, 74);
+    } else if (p.type === 'tree' && assets.treeSprite) {
+      ctx.fillStyle = 'rgba(14, 22, 18, 0.34)';
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h - 6, 46, 18, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.drawImage(assets.treeSprite, x - 16, y - 18, 128, 140);
     }
   }
 
-  // Lantern posts
+  // Real pixel-art iron lantern posts
   for (const l of map.lanterns) {
-    ctx.fillStyle = '#2d2926';
-    ctx.fillRect(l.x - 3, l.y - 26, 6, 28);
-    ctx.fillStyle = '#ffd27d';
-    ctx.fillRect(l.x - 5, l.y - 32, 10, 9);
-    ctx.strokeStyle = '#2d2926';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(l.x - 5, l.y - 32, 10, 9);
+    if (assets.lanternSprite) {
+      ctx.drawImage(assets.lanternSprite, l.x - 16, l.y - 54, 32, 60);
+    } else {
+      ctx.fillStyle = '#2d2926';
+      ctx.fillRect(l.x - 3, l.y - 26, 6, 28);
+      ctx.fillStyle = '#ffd27d';
+      ctx.fillRect(l.x - 5, l.y - 32, 10, 9);
+    }
   }
 }

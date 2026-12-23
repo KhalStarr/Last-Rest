@@ -1,0 +1,826 @@
+{
+  "group_id": "8b1810fa-cd53-4e34-a9e5-ae8885202eee",
+  "states": [
+    {
+      "character": {
+        "id": "d199f0a5-5970-4d1b-8ff0-01d23590d5bb",
+        "name": "Idle",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-05T02:05:03.115610+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {
+          "Waving": {
+            "south": [
+              "Idle/animations/Waving/south/frame_000.png",
+              "Idle/animations/Waving/south/frame_001.png",
+              "Idle/animations/Waving/south/frame_002.png",
+              "Idle/animations/Waving/south/frame_003.png",
+              "Idle/animations/Waving/south/frame_004.png",
+              "Idle/animations/Waving/south/frame_005.png",
+              "Idle/animations/Waving/south/frame_006.png",
+              "Idle/animations/Waving/south/frame_007.png",
+              "Idle/animations/Waving/south/frame_008.png",
+              "Idle/animations/Waving/south/frame_009.png",
+              "Idle/animations/Waving/south/frame_010.png",
+              "Idle/animations/Waving/south/frame_011.png",
+              "Idle/animations/Waving/south/frame_012.png",
+              "Idle/animations/Waving/south/frame_013.png",
+              "Idle/animations/Waving/south/frame_014.png",
+              "Idle/animations/Waving/south/frame_015.png",
+              "Idle/animations/Waving/south/frame_016.png"
+            ],
+            "east": [
+              "Idle/animations/Waving/east/frame_000.png",
+              "Idle/animations/Waving/east/frame_001.png",
+              "Idle/animations/Waving/east/frame_002.png",
+              "Idle/animations/Waving/east/frame_003.png",
+              "Idle/animations/Waving/east/frame_004.png",
+              "Idle/animations/Waving/east/frame_005.png",
+              "Idle/animations/Waving/east/frame_006.png",
+              "Idle/animations/Waving/east/frame_007.png",
+              "Idle/animations/Waving/east/frame_008.png",
+              "Idle/animations/Waving/east/frame_009.png",
+              "Idle/animations/Waving/east/frame_010.png",
+              "Idle/animations/Waving/east/frame_011.png",
+              "Idle/animations/Waving/east/frame_012.png",
+              "Idle/animations/Waving/east/frame_013.png",
+              "Idle/animations/Waving/east/frame_014.png",
+              "Idle/animations/Waving/east/frame_015.png",
+              "Idle/animations/Waving/east/frame_016.png"
+            ],
+            "north": [
+              "Idle/animations/Waving/north/frame_000.png",
+              "Idle/animations/Waving/north/frame_001.png",
+              "Idle/animations/Waving/north/frame_002.png",
+              "Idle/animations/Waving/north/frame_003.png",
+              "Idle/animations/Waving/north/frame_004.png",
+              "Idle/animations/Waving/north/frame_005.png",
+              "Idle/animations/Waving/north/frame_006.png",
+              "Idle/animations/Waving/north/frame_007.png",
+              "Idle/animations/Waving/north/frame_008.png",
+              "Idle/animations/Waving/north/frame_009.png",
+              "Idle/animations/Waving/north/frame_010.png",
+              "Idle/animations/Waving/north/frame_011.png",
+              "Idle/animations/Waving/north/frame_012.png",
+              "Idle/animations/Waving/north/frame_013.png",
+              "Idle/animations/Waving/north/frame_014.png",
+              "Idle/animations/Waving/north/frame_015.png",
+              "Idle/animations/Waving/north/frame_016.png"
+            ],
+            "west": [
+              "Idle/animations/Waving/west/frame_000.png",
+              "Idle/animations/Waving/west/frame_001.png",
+              "Idle/animations/Waving/west/frame_002.png",
+              "Idle/animations/Waving/west/frame_003.png",
+              "Idle/animations/Waving/west/frame_004.png",
+              "Idle/animations/Waving/west/frame_005.png",
+              "Idle/animations/Waving/west/frame_006.png",
+              "Idle/animations/Waving/west/frame_007.png",
+              "Idle/animations/Waving/west/frame_008.png",
+              "Idle/animations/Waving/west/frame_009.png",
+              "Idle/animations/Waving/west/frame_010.png",
+              "Idle/animations/Waving/west/frame_011.png",
+              "Idle/animations/Waving/west/frame_012.png",
+              "Idle/animations/Waving/west/frame_013.png",
+              "Idle/animations/Waving/west/frame_014.png",
+              "Idle/animations/Waving/west/frame_015.png",
+              "Idle/animations/Waving/west/frame_016.png"
+            ]
+          },
+          "Animate_the_character_transitioning_from_a_relaxed": {
+            "west": [
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_000.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_001.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_002.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_003.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_004.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_005.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/west/frame_006.png"
+            ],
+            "east": [
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_000.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_001.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_002.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_003.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_004.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_005.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/east/frame_006.png"
+            ],
+            "south": [
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_000.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_001.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_002.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_003.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_004.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_005.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/south/frame_006.png"
+            ],
+            "north": [
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_000.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_001.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_002.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_003.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_004.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_005.png",
+              "Idle/animations/Animate_the_character_transitioning_from_a_relaxed/north/frame_006.png"
+            ]
+          },
+          "Walking": {
+            "east": [
+              "Idle/animations/Walking/east/frame_000.png",
+              "Idle/animations/Walking/east/frame_001.png",
+              "Idle/animations/Walking/east/frame_002.png",
+              "Idle/animations/Walking/east/frame_003.png",
+              "Idle/animations/Walking/east/frame_004.png",
+              "Idle/animations/Walking/east/frame_005.png"
+            ],
+            "north": [
+              "Idle/animations/Walking/north/frame_000.png",
+              "Idle/animations/Walking/north/frame_001.png",
+              "Idle/animations/Walking/north/frame_002.png",
+              "Idle/animations/Walking/north/frame_003.png",
+              "Idle/animations/Walking/north/frame_004.png",
+              "Idle/animations/Walking/north/frame_005.png"
+            ],
+            "west": [
+              "Idle/animations/Walking/west/frame_000.png",
+              "Idle/animations/Walking/west/frame_001.png",
+              "Idle/animations/Walking/west/frame_002.png",
+              "Idle/animations/Walking/west/frame_003.png",
+              "Idle/animations/Walking/west/frame_004.png",
+              "Idle/animations/Walking/west/frame_005.png"
+            ],
+            "south": [
+              "Idle/animations/Walking/south/frame_000.png",
+              "Idle/animations/Walking/south/frame_001.png",
+              "Idle/animations/Walking/south/frame_002.png",
+              "Idle/animations/Walking/south/frame_003.png",
+              "Idle/animations/Walking/south/frame_004.png",
+              "Idle/animations/Walking/south/frame_005.png"
+            ]
+          },
+          "Climbing_Up_Stairs": {
+            "east": [
+              "Idle/animations/Climbing_Up_Stairs/east/frame_000.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_001.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_002.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_003.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_004.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_005.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_006.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_007.png",
+              "Idle/animations/Climbing_Up_Stairs/east/frame_008.png"
+            ],
+            "west": [
+              "Idle/animations/Climbing_Up_Stairs/west/frame_000.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_001.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_002.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_003.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_004.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_005.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_006.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_007.png",
+              "Idle/animations/Climbing_Up_Stairs/west/frame_008.png"
+            ],
+            "south": [
+              "Idle/animations/Climbing_Up_Stairs/south/frame_000.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_001.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_002.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_003.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_004.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_005.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_006.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_007.png",
+              "Idle/animations/Climbing_Up_Stairs/south/frame_008.png"
+            ],
+            "north": [
+              "Idle/animations/Climbing_Up_Stairs/north/frame_000.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_001.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_002.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_003.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_004.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_005.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_006.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_007.png",
+              "Idle/animations/Climbing_Up_Stairs/north/frame_008.png"
+            ]
+          },
+          "Stand_to_Floor_Sitting": {
+            "west": [
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_000.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_001.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_002.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_003.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_004.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_005.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_006.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_007.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_008.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_009.png",
+              "Idle/animations/Stand_to_Floor_Sitting/west/frame_010.png"
+            ],
+            "south": [
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_000.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_001.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_002.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_003.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_004.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_005.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_006.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_007.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_008.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_009.png",
+              "Idle/animations/Stand_to_Floor_Sitting/south/frame_010.png"
+            ],
+            "north": [
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_000.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_001.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_002.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_003.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_004.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_005.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_006.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_007.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_008.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_009.png",
+              "Idle/animations/Stand_to_Floor_Sitting/north/frame_010.png"
+            ],
+            "east": [
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_000.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_001.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_002.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_003.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_004.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_005.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_006.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_007.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_008.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_009.png",
+              "Idle/animations/Stand_to_Floor_Sitting/east/frame_010.png"
+            ]
+          },
+          "Stand_to_Sitting": {
+            "north": [
+              "Idle/animations/Stand_to_Sitting/north/frame_000.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_001.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_002.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_003.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_004.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_005.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_006.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_007.png",
+              "Idle/animations/Stand_to_Sitting/north/frame_008.png"
+            ],
+            "east": [
+              "Idle/animations/Stand_to_Sitting/east/frame_000.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_001.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_002.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_003.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_004.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_005.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_006.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_007.png",
+              "Idle/animations/Stand_to_Sitting/east/frame_008.png"
+            ],
+            "west": [
+              "Idle/animations/Stand_to_Sitting/west/frame_000.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_001.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_002.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_003.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_004.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_005.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_006.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_007.png",
+              "Idle/animations/Stand_to_Sitting/west/frame_008.png"
+            ],
+            "south": [
+              "Idle/animations/Stand_to_Sitting/south/frame_000.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_001.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_002.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_003.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_004.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_005.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_006.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_007.png",
+              "Idle/animations/Stand_to_Sitting/south/frame_008.png"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "character": {
+        "id": "424982d6-02dc-48ba-99a7-342ce24c68a1",
+        "name": "Floor Sitting",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, warm espresso brown outlines",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-05T02:28:57.314603+00:00"
+      },
+      "folder": "Floor_Sitting",
+      "frames": {
+        "rotations": {
+          "south": "Floor_Sitting/rotations/south.png",
+          "south-east": "Floor_Sitting/rotations/south-east.png",
+          "east": "Floor_Sitting/rotations/east.png",
+          "north-east": "Floor_Sitting/rotations/north-east.png",
+          "north": "Floor_Sitting/rotations/north.png",
+          "north-west": "Floor_Sitting/rotations/north-west.png",
+          "west": "Floor_Sitting/rotations/west.png",
+          "south-west": "Floor_Sitting/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    },
+    {
+      "character": {
+        "id": "34ed6568-7ba4-4dce-aebd-bc142219a0e1",
+        "name": "Chair Sitting",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-05T02:32:34.210167+00:00"
+      },
+      "folder": "Chair_Sitting",
+      "frames": {
+        "rotations": {
+          "south": "Chair_Sitting/rotations/south.png",
+          "south-east": "Chair_Sitting/rotations/south-east.png",
+          "east": "Chair_Sitting/rotations/east.png",
+          "north-east": "Chair_Sitting/rotations/north-east.png",
+          "north": "Chair_Sitting/rotations/north.png",
+          "north-west": "Chair_Sitting/rotations/north-west.png",
+          "west": "Chair_Sitting/rotations/west.png",
+          "south-west": "Chair_Sitting/rotations/south-west.png"
+        },
+        "animations": {
+          "Sitting_to_Laying": {
+            "west": [
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_008.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_009.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/west/frame_010.png"
+            ],
+            "north": [
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_008.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_009.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/north/frame_010.png"
+            ],
+            "south": [
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_008.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_009.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/south/frame_010.png"
+            ],
+            "east": [
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_008.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_009.png",
+              "Chair_Sitting/animations/Sitting_to_Laying/east/frame_010.png"
+            ]
+          },
+          "Sitting_to_Stand": {
+            "south": [
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/south/frame_008.png"
+            ],
+            "east": [
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/east/frame_008.png"
+            ],
+            "north": [
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/north/frame_008.png"
+            ],
+            "west": [
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_000.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_001.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_002.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_003.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_004.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_005.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_006.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_007.png",
+              "Chair_Sitting/animations/Sitting_to_Stand/west/frame_008.png"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "character": {
+        "id": "a6240134-0baf-4a7e-b44e-27e2c1f4b019",
+        "name": "Interacting",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-05T02:37:40.450563+00:00"
+      },
+      "folder": "Interacting",
+      "frames": {
+        "rotations": {
+          "south": "Interacting/rotations/south.png",
+          "south-east": "Interacting/rotations/south-east.png",
+          "east": "Interacting/rotations/east.png",
+          "north-east": "Interacting/rotations/north-east.png",
+          "north": "Interacting/rotations/north.png",
+          "north-west": "Interacting/rotations/north-west.png",
+          "west": "Interacting/rotations/west.png",
+          "south-west": "Interacting/rotations/south-west.png"
+        },
+        "animations": {
+          "Walking_with_Item": {
+            "west": [
+              "Interacting/animations/Walking_with_Item/west/frame_000.png",
+              "Interacting/animations/Walking_with_Item/west/frame_001.png",
+              "Interacting/animations/Walking_with_Item/west/frame_002.png",
+              "Interacting/animations/Walking_with_Item/west/frame_003.png",
+              "Interacting/animations/Walking_with_Item/west/frame_004.png",
+              "Interacting/animations/Walking_with_Item/west/frame_005.png",
+              "Interacting/animations/Walking_with_Item/west/frame_006.png",
+              "Interacting/animations/Walking_with_Item/west/frame_007.png",
+              "Interacting/animations/Walking_with_Item/west/frame_008.png"
+            ],
+            "north": [
+              "Interacting/animations/Walking_with_Item/north/frame_000.png",
+              "Interacting/animations/Walking_with_Item/north/frame_001.png",
+              "Interacting/animations/Walking_with_Item/north/frame_002.png",
+              "Interacting/animations/Walking_with_Item/north/frame_003.png",
+              "Interacting/animations/Walking_with_Item/north/frame_004.png",
+              "Interacting/animations/Walking_with_Item/north/frame_005.png",
+              "Interacting/animations/Walking_with_Item/north/frame_006.png",
+              "Interacting/animations/Walking_with_Item/north/frame_007.png",
+              "Interacting/animations/Walking_with_Item/north/frame_008.png"
+            ],
+            "east": [
+              "Interacting/animations/Walking_with_Item/east/frame_000.png",
+              "Interacting/animations/Walking_with_Item/east/frame_001.png",
+              "Interacting/animations/Walking_with_Item/east/frame_002.png",
+              "Interacting/animations/Walking_with_Item/east/frame_003.png",
+              "Interacting/animations/Walking_with_Item/east/frame_004.png",
+              "Interacting/animations/Walking_with_Item/east/frame_005.png",
+              "Interacting/animations/Walking_with_Item/east/frame_006.png",
+              "Interacting/animations/Walking_with_Item/east/frame_007.png",
+              "Interacting/animations/Walking_with_Item/east/frame_008.png"
+            ],
+            "south": [
+              "Interacting/animations/Walking_with_Item/south/frame_000.png",
+              "Interacting/animations/Walking_with_Item/south/frame_001.png",
+              "Interacting/animations/Walking_with_Item/south/frame_002.png",
+              "Interacting/animations/Walking_with_Item/south/frame_003.png",
+              "Interacting/animations/Walking_with_Item/south/frame_004.png",
+              "Interacting/animations/Walking_with_Item/south/frame_005.png",
+              "Interacting/animations/Walking_with_Item/south/frame_006.png",
+              "Interacting/animations/Walking_with_Item/south/frame_007.png",
+              "Interacting/animations/Walking_with_Item/south/frame_008.png"
+            ]
+          },
+          "Interaction_to_Idle": {
+            "south": [
+              "Interacting/animations/Interaction_to_Idle/south/frame_000.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_001.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_002.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_003.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_004.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_005.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_006.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_007.png",
+              "Interacting/animations/Interaction_to_Idle/south/frame_008.png"
+            ],
+            "east": [
+              "Interacting/animations/Interaction_to_Idle/east/frame_000.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_001.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_002.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_003.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_004.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_005.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_006.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_007.png",
+              "Interacting/animations/Interaction_to_Idle/east/frame_008.png"
+            ],
+            "north": [
+              "Interacting/animations/Interaction_to_Idle/north/frame_000.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_001.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_002.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_003.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_004.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_005.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_006.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_007.png",
+              "Interacting/animations/Interaction_to_Idle/north/frame_008.png"
+            ],
+            "west": [
+              "Interacting/animations/Interaction_to_Idle/west/frame_000.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_001.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_002.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_003.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_004.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_005.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_006.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_007.png",
+              "Interacting/animations/Interaction_to_Idle/west/frame_008.png"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "character": {
+        "id": "4cd91b86-3915-441f-b39d-3536bb9eada8",
+        "name": "Laying",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-05T02:40:57.474708+00:00"
+      },
+      "folder": "Laying",
+      "frames": {
+        "rotations": {
+          "south": "Laying/rotations/south.png",
+          "south-east": "Laying/rotations/south-east.png",
+          "east": "Laying/rotations/east.png",
+          "north-east": "Laying/rotations/north-east.png",
+          "north": "Laying/rotations/north.png",
+          "north-west": "Laying/rotations/north-west.png",
+          "west": "Laying/rotations/west.png",
+          "south-west": "Laying/rotations/south-west.png"
+        },
+        "animations": {
+          "Animate_the_character_transitioning_smoothly_from": {
+            "north": [
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_000.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_001.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_002.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_003.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_004.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_005.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_006.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_007.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_008.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_009.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/north/frame_010.png"
+            ],
+            "east": [
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_000.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_001.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_002.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_003.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_004.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_005.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_006.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_007.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_008.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_009.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/east/frame_010.png"
+            ],
+            "south": [
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_000.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_001.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_002.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_003.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_004.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_005.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_006.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_007.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_008.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_009.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/south/frame_010.png"
+            ],
+            "west": [
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_000.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_001.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_002.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_003.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_004.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_005.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_006.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_007.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_008.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_009.png",
+              "Laying/animations/Animate_the_character_transitioning_smoothly_from/west/frame_010.png"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "character": {
+        "id": "ce89a49c-4135-4d98-9520-d2bac39cb166",
+        "name": "X tool hand",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin, one hand shaped to grip a handle, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-06T01:47:36.124636+00:00"
+      },
+      "folder": "X_tool_hand",
+      "frames": {
+        "rotations": {
+          "south": "X_tool_hand/rotations/south.png",
+          "south-east": "X_tool_hand/rotations/south-east.png",
+          "east": "X_tool_hand/rotations/east.png",
+          "north-east": "X_tool_hand/rotations/north-east.png",
+          "north": "X_tool_hand/rotations/north.png",
+          "north-west": "X_tool_hand/rotations/north-west.png",
+          "west": "X_tool_hand/rotations/west.png",
+          "south-west": "X_tool_hand/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    },
+    {
+      "character": {
+        "id": "8eed92c0-6180-4d87-bb8a-7d538c8bb3ad",
+        "name": "X tool hand v2",
+        "prompt": "A cute chibi human base with a rounded head, expressive dark eyes, and warm peach skin in a neutral standing pose, completely bald, wearing only plain grey underwear (a fitted sleeveless top and briefs), barefoot, plain skin with the right hand curled in a firm grip, relaxed neutral standing pose",
+        "size": {
+          "width": 96,
+          "height": 96
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "high top-down",
+        "created_at": "2026-12-06T01:51:29.732701+00:00"
+      },
+      "folder": "X_tool_hand_v2",
+      "frames": {
+        "rotations": {
+          "south": "X_tool_hand_v2/rotations/south.png",
+          "south-east": "X_tool_hand_v2/rotations/south-east.png",
+          "east": "X_tool_hand_v2/rotations/east.png",
+          "north-east": "X_tool_hand_v2/rotations/north-east.png",
+          "north": "X_tool_hand_v2/rotations/north.png",
+          "north-west": "X_tool_hand_v2/rotations/north-west.png",
+          "west": "X_tool_hand_v2/rotations/west.png",
+          "south-west": "X_tool_hand_v2/rotations/south-west.png"
+        },
+        "animations": {
+          "Opening_Door": {
+            "south": [
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_000.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_001.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_002.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_003.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_004.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_005.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_006.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_007.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_008.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_009.png",
+              "X_tool_hand_v2/animations/Opening_Door/south/frame_010.png"
+            ]
+          },
+          "Tool_Swing": {
+            "east": [
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_000.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_001.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_002.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_003.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_004.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_005.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_006.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_007.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_008.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_009.png",
+              "X_tool_hand_v2/animations/Tool_Swing/east/frame_010.png"
+            ],
+            "south": [
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_000.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_001.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_002.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_003.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_004.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_005.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_006.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_007.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_008.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_009.png",
+              "X_tool_hand_v2/animations/Tool_Swing/south/frame_010.png"
+            ],
+            "north": [
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_000.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_001.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_002.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_003.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_004.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_005.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_006.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_007.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_008.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_009.png",
+              "X_tool_hand_v2/animations/Tool_Swing/north/frame_010.png"
+            ],
+            "west": [
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_000.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_001.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_002.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_003.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_004.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_005.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_006.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_007.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_008.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_009.png",
+              "X_tool_hand_v2/animations/Tool_Swing/west/frame_010.png"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-12-16T18:15:32.592945"
+}
