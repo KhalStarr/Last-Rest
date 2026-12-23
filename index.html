@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Last Rest — Map Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud-top">
+      <div class="title-group">
+        <h1>LAST REST</h1>
+        <span class="subtitle">Graveyard Map Prototype</span>
+      </div>
+      <div class="hud-actions">
+        <span id="zone-badge" class="badge">Zone 1 · Starter Grounds</span>
+        <button id="btn-zones" type="button" title="Toggle zone borders (Z)">Zones: On</button>
+        <button id="btn-night" type="button" title="Toggle day/night cycle (N)">Mode: Dusk</button>
+      </div>
+    </header>
+
+    <div id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="576"></canvas>
+      <div id="toast" class="toast hidden" aria-live="polite"></div>
+      <div id="prompt" class="prompt hidden"></div>
+    </div>
+
+    <footer id="hud-bottom">
+      <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+      <span><kbd>E</kbd> Inspect</span>
+      <span><kbd>Z</kbd> Zones</span>
+      <span><kbd>N</kbd> Time of Day</span>
+      <span><kbd>Scroll</kbd> Zoom</span>
+      <span id="coords" class="coords">Tile 0, 0</span>
+    </footer>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

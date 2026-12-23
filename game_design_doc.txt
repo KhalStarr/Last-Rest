@@ -1,0 +1,57 @@
+=========================================
+LAST REST - Game Design Document (MVP)
+=========================================
+
+1. PITCH & SCOPE
+- Genre: Cozy-Macabre Management Sim (light idle/timer elements)
+- Perspective: 2D Pixel Art, Top-Down 3/4 View
+- Platform: Browser-based (HTML5 / Canvas for Itch.io)
+- Tile Size: 32x32 or 64x64 (TBD based on existing tileset)
+- Setting: Single enclosed graveyard map. No town, no overworld, no combat.
+- Tone: Cozy-macabre with dark humor (quirky epitaphs, weird causes of death, rare midnight arrivals).
+- Target Playtime (MVP): 30-60 minutes to unlock all land expansions & max reputation (endless play after).
+
+2. CORE DESIGN PILLARS
+- NO sleep system: Continuous flow with a 4-6 real-time minute atmospheric day/night cycle.
+- Deliveries happen whenever the gate queue has space.
+- Midnight Arrivals: Occasional spooky/VIP night requests that pay 2x coins and unlock funny epitaphs.
+- Auto-save to browser localStorage every 30 seconds and on major actions.
+
+3. CORE GAMEPLAY LOOP
+1. Delivery: Gate bell rings -> Request Card appears (Name, Cause of Death, Burial vs. Cremation, 1-2 quirks).
+2. Service:
+   - Burial: Claim open tile -> Dig hole -> Carry/place casket -> Fill in -> Place marker (Wood / Stone / Marble).
+   - Cremation: Carry casket to Crematorium -> Wait burn timer -> Collect Urn -> Place in Columbarium Wall or hand to gate.
+3. Payout & Reputation: Family pays base fee + tip bonuses for matching wishes. Peace Rating updates.
+4. Upkeep & Expansion: Pull weeds, sweep leaves, water wilted flowers, repair leaning stones, buy land & upgrades.
+
+4. REQUEST QUIRKS (THE PUZZLE)
+- Service Type: Burial vs. Cremation
+- Proximity Wishes: Near flowers, shade (near tree), far from crematorium, introvert (no adjacent graves).
+- Marker Tier: Simple Wood -> Carved Stone -> Ornate Marble.
+- Night Owl / Midnight: Bonus tip if handled at night.
+- No Peeking: Wants immediate cremation (higher base pay).
+
+5. LAND EXPANSION ZONES
+- Zone 1 (Starter): ~12 graves, tool shed, gate, basic stone pyre/crematorium.
+- Zone 2 (East Meadow): ~20 more graves + Flower Nursery.
+- Zone 3 (West Ridge): Marble plots, Mausoleums, Columbarium Wall (saves space for urns).
+- Zone 4 (The Old Willow): Scenic grove with weeping willow; VIP families pay big tips.
+
+6. CONTROLS (MINIMAL)
+- WASD / Arrow Keys: Move player
+- E / Left Click: Context-sensitive interact (dig, pick up/drop casket or urn, clean weeds, open gate/shop).
+
+7. MVP BUILD ORDER
+1. Grid & Camera: Load tileset, render Zone 1, player movement + collision.
+2. Burial Loop: Dummy casket at gate -> pick up -> dig -> place -> fill -> marker -> coins.
+3. Cremation Loop: Casket -> furnace -> timer -> urn -> columbarium/gate -> coins.
+4. Upkeep & Peace Rating: Slow decay timer spawns weeds/wilted flowers + clean prompt.
+5. Day/Night + Lights: Tint overlay + radial warm glow on lanterns and furnace.
+6. Land Expansion & Shop: Buy Zone signs + Shovel Speed, Furnace Speed, Decorations.
+
+8. EXPLICITLY CUT (ANTI-SCOPE CREEP)
+- No NPC towns or leaving the graveyard.
+- No story dialogue trees or relationship hearts.
+- No stamina/hunger bar.
+- No combat, ghosts attacking, or survival mechanics.
