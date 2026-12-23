@@ -410,7 +410,7 @@ export function renderMapTerrain(ctx, map, assets, showZones, time) {
     const py = plot.ty * TILE_SIZE;
     ctx.drawImage(
       assets.tilledSoil,
-      1 * TILE_SIZE, 1 * TILE_SIZE, TILE_SIZE, TILE_SIZE,
+      1 * TILE_SIZE, 3 * TILE_SIZE, TILE_SIZE, TILE_SIZE,
       px + 8, py + 10, TILE_SIZE - 16, TILE_SIZE - 20
     );
     ctx.strokeStyle = 'rgba(56, 40, 28, 0.55)';
