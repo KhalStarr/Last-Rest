@@ -1,7 +1,7 @@
 import { createGraveyardMap, getZoneAt, prepareGloomyAssets, renderMapTerrain, TILE_SIZE } from './map.js';
 import { createPlayer, renderPlayer, updatePlayer } from './player.js';
 
-const GAME_VERSION = '0.3.0';
+const GAME_VERSION = '0.3.1';
 
 const canvas = document.getElementById('game-canvas');
 const ctx = canvas.getContext('2d');
