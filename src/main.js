@@ -1,4 +1,4 @@
-import { createGraveyardMap, getZoneAt, renderMapTerrain, TILE_SIZE } from './map.js';
+import { createGraveyardMap, getZoneAt, prepareGloomyAssets, renderMapTerrain, TILE_SIZE } from './map.js';
 import { createPlayer, renderPlayer, updatePlayer } from './player.js';
 
 const canvas = document.getElementById('game-canvas');
@@ -155,7 +155,7 @@ async function start() {
       loadImage('assets/Terrain/flower_grass_64x64.png'),
       loadImage('assets/Terrain/tilled_soil_wang.png'),
     ]);
-    assets = { dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil };
+    assets = prepareGloomyAssets({ dirtWang, bogWang, mudOverlay, dirtOverlay, cobbleOverlay, flowerGrass, tilledSoil });
   } catch (err) {
     ctx.fillStyle = '#151210';
     ctx.fillRect(0, 0, canvas.width, canvas.height);

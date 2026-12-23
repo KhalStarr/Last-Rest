@@ -66,11 +66,19 @@ export function createGraveyardMap() {
   const dirtCorners = createGrid(cw, ch, 0);
   const cobbleCorners = createGrid(cw, ch, 0);
 
-  // Zone 4: Scenic bog pond in The Old Willow (North)
-  fillEllipse(bogCorners, 16.5, 4.1, 3.6, 1.9, 1);
-  // Subtle mud shore ring around pond & near tool shed
-  fillEllipse(mudCorners, 16.5, 4.1, 4.2, 2.35, 1);
+  // Zone 4: Winding gloomy bog encircling The Old Willow peninsula (North)
+  fillEllipse(bogCorners, 17.2, 4.0, 4.8, 2.2, 1);
+  fillEllipse(bogCorners, 4.6, 3.8, 2.8, 1.9, 1);
+  // Carve a dry willow overlook peninsula so you can walk right up to the tree
+  fillEllipse(bogCorners, 9.0, 3.2, 2.4, 1.8, 0);
+  // Small stagnant marsh pocket tucked in Zone 2 (East Meadow) southeast corner
+  fillEllipse(bogCorners, 22.8, 15.8, 2.2, 1.5, 1);
+  // Muddy, damp bog shorelines & low spots around the shed
+  fillEllipse(mudCorners, 17.2, 4.0, 5.4, 2.7, 1);
+  fillEllipse(mudCorners, 4.6, 3.8, 3.3, 2.4, 1);
+  fillEllipse(mudCorners, 22.8, 15.8, 2.7, 1.9, 1);
   fillRect(mudCorners, 9, 13, 3, 2, 1); // around tool shed
+  fillRect(mudCorners, 12, 5, 2, 2, 1); // damp trail near north bog
 
   // Cobblestone main entry path from South Gate up into Zone 1 plaza
   fillRect(cobbleCorners, 12, 9, 3, 9, 1);
@@ -81,10 +89,10 @@ export function createGraveyardMap() {
 
   // Dirt paths connecting grave rows, Zone 2 meadow, and Zone 4 willow overlook
   fillRect(dirtCorners, 10, 9, 13, 1, 1); // cross path to East Meadow
-  fillRect(dirtCorners, 12, 4, 2, 6, 1); // path north toward the Old Willow
-  fillRect(dirtCorners, 7, 3, 6, 2, 1);  // overlook clearing by willow
+  fillRect(dirtCorners, 11, 4, 2, 6, 1); // path north toward the Old Willow
+  fillRect(dirtCorners, 7, 3, 5, 2, 1);  // overlook clearing by willow
   fillRect(dirtCorners, 19, 9, 2, 6, 1); // East Meadow loop spine
-  fillRect(dirtCorners, 19, 14, 5, 1, 1);
+  fillRect(dirtCorners, 19, 13, 3, 1, 1);
 
   // Dirt foundation patches for grave plots in Zone 1 (12 starter plots)
   const plotTiles = [
@@ -280,14 +288,38 @@ function drawWangLayer(ctx, img, cornerGrid, map) {
   }
 }
 
+function tintImageForGloom(img, filter) {
+  const off = document.createElement('canvas');
+  off.width = img.width;
+  off.height = img.height;
+  const octx = off.getContext('2d');
+  octx.filter = filter;
+  octx.drawImage(img, 0, 0);
+  return off;
+}
+
+export function prepareGloomyAssets(assets) {
+  // Desaturated, cool olive-slate grade so grass feels overcast and gloomy
+  return {
+    ...assets,
+    gloomyGrass: tintImageForGloom(assets.bogWang, 'saturate(0.58) brightness(0.76) hue-rotate(-6deg)'),
+    gloomyFlower: tintImageForGloom(assets.flowerGrass, 'saturate(0.52) brightness(0.72) hue-rotate(-8deg)'),
+    bogWang: tintImageForGloom(assets.bogWang, 'saturate(0.82) brightness(0.84)'),
+    mudOverlay: tintImageForGloom(assets.mudOverlay, 'saturate(0.75) brightness(0.86)'),
+    dirtOverlay: tintImageForGloom(assets.dirtOverlay, 'saturate(0.78) brightness(0.88)'),
+    cobbleOverlay: tintImageForGloom(assets.cobbleOverlay, 'saturate(0.8) brightness(0.88)'),
+  };
+}
+
 export function renderMapTerrain(ctx, map, assets, showZones, time) {
-  // 1. Base olive grass from dirt_path_wang tile (1, 3)
-  const grassSheet = assets.dirtWang;
+  // 1. Dull, gloomy base grass sourced from bog_water_wang tile (1, 3)
+  const grassSheet = assets.gloomyGrass || assets.bogWang;
+  const flowerSheet = assets.gloomyFlower || assets.flowerGrass;
   for (let ty = 0; ty < map.rows; ty++) {
     for (let tx = 0; tx < map.cols; tx++) {
       const flower = map.flowerTiles.has(`${tx},${ty}`);
       if (flower) {
-        ctx.drawImage(assets.flowerGrass, tx * TILE_SIZE, ty * TILE_SIZE, TILE_SIZE, TILE_SIZE);
+        ctx.drawImage(flowerSheet, tx * TILE_SIZE, ty * TILE_SIZE, TILE_SIZE, TILE_SIZE);
       } else {
         ctx.drawImage(
           grassSheet,
@@ -295,11 +327,11 @@ export function renderMapTerrain(ctx, map, assets, showZones, time) {
           tx * TILE_SIZE, ty * TILE_SIZE, TILE_SIZE, TILE_SIZE
         );
       }
-      // Subtle darkening around the outer graveyard border to frame the map
-      if (tx === 0 || ty === 0 || tx === map.cols - 1 || ty === map.rows - 1) {
-        ctx.fillStyle = 'rgba(20, 18, 16, 0.28)';
-        ctx.fillRect(tx * TILE_SIZE, ty * TILE_SIZE, TILE_SIZE, TILE_SIZE);
-      }
+      // Soft overcast wash + border darkening to frame the graveyard
+      ctx.fillStyle = (tx === 0 || ty === 0 || tx === map.cols - 1 || ty === map.rows - 1)
+        ? 'rgba(18, 22, 22, 0.34)'
+        : 'rgba(24, 32, 34, 0.08)';
+      ctx.fillRect(tx * TILE_SIZE, ty * TILE_SIZE, TILE_SIZE, TILE_SIZE);
     }
   }
 
